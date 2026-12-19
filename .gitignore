@@ -1,0 +1,19 @@
+# Environments & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Build artifacts
+cpp_metal/build/
+*.dylib
+*.so
+*.o
+
+# Exported model weights & tokenized corpora (regenerate via scripts/)
+weights/
+weights_rerank/
+data/
+*.bin
+*.npz

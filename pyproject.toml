@@ -1,0 +1,28 @@
+[project]
+name = "spec-infer"
+version = "0.1.0"
+description = "Task- and architecture-specific custom GPU inference engines and kernels"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=4.48.0",
+    "safetensors>=0.4.5",
+    "datasets>=3.0.0",
+    "scikit-learn>=1.5.0",
+    "numpy>=1.26.0",
+    "mlx>=0.22.0",
+    "onnx>=1.17.0",
+    "onnxruntime>=1.20.0",
+    "sentencepiece>=0.2.0",
+    "protobuf>=5.0.0",
+    "huggingface-hub>=0.27.0",
+    "tabulate>=0.9.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["spec_infer", "benchmarks", "py_metal", "scripts"]
