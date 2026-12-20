@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 810" width="1160" height="810" role="img" aria-label="spec-infer Apple M5 Pro 4-scenario benchmarks and MS MARCO/BEIR evaluation">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+</style>
+<rect x="0" y="0" width="1160" height="810" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1.2"/>
+<text x="28" y="34" class="sans" font-size="16" font-weight="700" fill="#e6edf3">spec-infer · Apple M5 Pro (Metal 4 MPP) — Four Scenarios &amp; Ranking Quality</text>
+<text x="1132" y="34" text-anchor="end" class="mono" font-size="11" fill="#768390">20-core GPU · 48 GB unified · 0% quality loss</text>
+<line x1="28" y1="48" x2="1132" y2="48" stroke="#262c36" stroke-width="1"/>
+<rect x="28" y="62" width="544" height="286" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>
+<text x="44" y="84" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">SCENARIO 1</text>
+<text x="44" y="102" class="sans" font-size="13.5" font-weight="700" fill="#e6edf3">Single-Request Gain / Loss vs MPS FP16 (B = 1)</text>
+<text x="556" y="84" text-anchor="end" class="mono" font-size="10" fill="#768390">solid = FP16 · dotted = INT8</text>
+<rect x="82" y="275.7" width="344" height="30.3" fill="rgba(157,167,179,0.08)"/>
+<line x1="82" y1="299.9" x2="426" y2="299.9" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="303.4" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">0.80×</text>
+<line x1="82" y1="275.7" x2="426" y2="275.7" stroke="#9da7b3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="74" y="279.2" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#e6edf3">1.0×</text>
+<line x1="82" y1="245.3" x2="426" y2="245.3" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="248.8" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">1.25×</text>
+<line x1="82" y1="215.0" x2="426" y2="215.0" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="218.5" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">1.5×</text>
+<line x1="82" y1="184.7" x2="426" y2="184.7" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="188.2" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">1.75×</text>
+<line x1="82" y1="154.3" x2="426" y2="154.3" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="157.8" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">2.0×</text>
+<line x1="82" y1="124.0" x2="426" y2="124.0" stroke="#1f2630" stroke-width="1"/>
+<text x="74" y="127.5" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">2.25×</text>
+<text x="82.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">S=32</text>
+<text x="168.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">S=64</text>
+<text x="254.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">S=128</text>
+<text x="340.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">S=256</text>
+<text x="426.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">S=512</text>
+<polyline fill="none" stroke="#e6edf3" stroke-width="2.2" points="82.0,246.2 168.0,240.6 254.0,231.1 340.0,208.5 426.0,213.4"/>
+<circle cx="82.0" cy="246.2" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1.4"/>
+<circle cx="168.0" cy="240.6" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1.4"/>
+<circle cx="254.0" cy="231.1" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1.4"/>
+<circle cx="340.0" cy="208.5" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1.4"/>
+<circle cx="426.0" cy="213.4" r="3" fill="#e6edf3" stroke="#e6edf3" stroke-width="1.4"/>
+<text x="436" y="205.4" class="mono" font-size="10" font-weight="700" fill="#e6edf3">GTE FP16 · 1.51×</text>
+<polyline fill="none" stroke="#768390" stroke-width="1.5" stroke-dasharray="2 3" points="82.0,201.0 168.0,218.1 254.0,229.0 340.0,214.7 426.0,220.3"/>
+<circle cx="82.0" cy="201.0" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="168.0" cy="218.1" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="254.0" cy="229.0" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="340.0" cy="214.7" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="426.0" cy="220.3" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<text x="436" y="219.4" class="mono" font-size="10" font-weight="500" fill="#768390">GTE INT8 · 1.46×</text>
+<polyline fill="none" stroke="#7aa2f7" stroke-width="2.4" points="82.0,229.2 168.0,226.7 254.0,226.7 340.0,222.0 426.0,223.9"/>
+<circle cx="82.0" cy="229.2" r="3" fill="#7aa2f7" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="168.0" cy="226.7" r="3" fill="#7aa2f7" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="254.0" cy="226.7" r="3" fill="#7aa2f7" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="340.0" cy="222.0" r="3" fill="#7aa2f7" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="426.0" cy="223.9" r="3" fill="#7aa2f7" stroke="#7aa2f7" stroke-width="1.4"/>
+<text x="436" y="234.9" class="mono" font-size="10" font-weight="700" fill="#7aa2f7">Qwen3 FP16 · 1.43×</text>
+<polyline fill="none" stroke="#7aa2f7" stroke-width="1.5" stroke-dasharray="2 3" points="82.0,137.3 168.0,164.5 254.0,227.5 340.0,234.8 426.0,242.5"/>
+<circle cx="82.0" cy="137.3" r="3" fill="#131820" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="168.0" cy="164.5" r="3" fill="#131820" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="254.0" cy="227.5" r="3" fill="#131820" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="340.0" cy="234.8" r="3" fill="#131820" stroke="#7aa2f7" stroke-width="1.4"/>
+<circle cx="426.0" cy="242.5" r="3" fill="#131820" stroke="#7aa2f7" stroke-width="1.4"/>
+<text x="436" y="252.5" class="mono" font-size="10" font-weight="500" fill="#7aa2f7">Qwen3 INT8 · 1.27×</text>
+<polyline fill="none" stroke="#9da7b3" stroke-width="1.8" stroke-dasharray="5 4" points="82.0,277.9 168.0,282.2 254.0,288.1 340.0,282.3 426.0,279.5"/>
+<circle cx="82.0" cy="277.9" r="3" fill="#9da7b3" stroke="#9da7b3" stroke-width="1.4"/>
+<circle cx="168.0" cy="282.2" r="3" fill="#9da7b3" stroke="#9da7b3" stroke-width="1.4"/>
+<circle cx="254.0" cy="288.1" r="3" fill="#9da7b3" stroke="#9da7b3" stroke-width="1.4"/>
+<circle cx="340.0" cy="282.3" r="3" fill="#9da7b3" stroke="#9da7b3" stroke-width="1.4"/>
+<circle cx="426.0" cy="279.5" r="3" fill="#9da7b3" stroke="#9da7b3" stroke-width="1.4"/>
+<text x="436" y="280.5" class="mono" font-size="10" font-weight="500" fill="#9da7b3">BGE FP16 · 0.97×</text>
+<polyline fill="none" stroke="#768390" stroke-width="1.3" stroke-dasharray="2 3" points="82.0,216.3 168.0,245.3 254.0,277.9 340.0,280.2 426.0,284.7"/>
+<circle cx="82.0" cy="216.3" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="168.0" cy="245.3" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="254.0" cy="277.9" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="340.0" cy="280.2" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<circle cx="426.0" cy="284.7" r="3" fill="#131820" stroke="#768390" stroke-width="1.4"/>
+<text x="436" y="297.7" class="mono" font-size="10" font-weight="500" fill="#768390">BGE INT8 · 0.93×</text>
+<text x="90.0" y="140.3" class="mono" font-size="10" font-weight="700" fill="#7aa2f7">2.14× (4.40 ms)</text>
+<rect x="588" y="62" width="544" height="286" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>
+<text x="604" y="84" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">SCENARIO 2</text>
+<text x="604" y="102" class="sans" font-size="13.5" font-weight="700" fill="#e6edf3">Variable-Length Batching &amp; Shared Prefix KV</text>
+<text x="1116" y="84" text-anchor="end" class="mono" font-size="10" fill="#768390">speedup vs padded MPS FP16</text>
+<rect x="634" y="292.4" width="326" height="13.6" fill="rgba(157,167,179,0.08)"/>
+<line x1="634" y1="292.4" x2="960" y2="292.4" stroke="#9da7b3" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="626" y="295.9" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#e6edf3">1×</text>
+<line x1="634" y1="265.3" x2="960" y2="265.3" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="268.8" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">2×</text>
+<line x1="634" y1="238.1" x2="960" y2="238.1" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="241.6" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">3×</text>
+<line x1="634" y1="210.9" x2="960" y2="210.9" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="214.4" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">4×</text>
+<line x1="634" y1="183.8" x2="960" y2="183.8" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="187.3" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">5×</text>
+<line x1="634" y1="156.6" x2="960" y2="156.6" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="160.1" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">6×</text>
+<line x1="634" y1="129.4" x2="960" y2="129.4" stroke="#1f2630" stroke-width="1"/>
+<text x="626" y="132.9" text-anchor="end" class="mono" font-size="10" font-weight="400" fill="#768390">7×</text>
+<text x="634.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=1</text>
+<text x="699.2" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=4</text>
+<text x="764.4" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=8</text>
+<text x="829.6" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=16</text>
+<text x="894.8" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=32</text>
+<text x="960.0" y="324" text-anchor="middle" class="mono" font-size="10" fill="#768390">B=64</text>
+<polyline fill="none" stroke="#7aa2f7" stroke-width="2.4" points="634.0,280.0 699.2,249.9 764.4,222.9 829.6,188.3 894.8,168.1 960.0,135.2"/>
+<circle cx="634.0" cy="280.0" r="3" fill="#7aa2f7"/>
+<circle cx="699.2" cy="249.9" r="3" fill="#7aa2f7"/>
+<circle cx="764.4" cy="222.9" r="3" fill="#7aa2f7"/>
+<circle cx="829.6" cy="188.3" r="3" fill="#7aa2f7"/>
+<circle cx="894.8" cy="168.1" r="3" fill="#7aa2f7"/>
+<circle cx="960.0" cy="135.2" r="3" fill="#7aa2f7"/>
+<text x="969" y="139.2" class="mono" font-size="9.8" font-weight="700" fill="#7aa2f7">GTE ragged 6.79×</text>
+<polyline fill="none" stroke="#e6edf3" stroke-width="2.0" stroke-dasharray="5 4" points="634.0,298.0 699.2,273.8 764.4,240.9 829.6,215.6 894.8,198.6 960.0,191.2"/>
+<circle cx="634.0" cy="298.0" r="3" fill="#e6edf3"/>
+<circle cx="699.2" cy="273.8" r="3" fill="#e6edf3"/>
+<circle cx="764.4" cy="240.9" r="3" fill="#e6edf3"/>
+<circle cx="829.6" cy="215.6" r="3" fill="#e6edf3"/>
+<circle cx="894.8" cy="198.6" r="3" fill="#e6edf3"/>
+<circle cx="960.0" cy="191.2" r="3" fill="#e6edf3"/>
+<text x="969" y="188.2" class="mono" font-size="9.8" font-weight="500" fill="#e6edf3">BGE ragged 4.72×</text>
+<polyline fill="none" stroke="#7aa2f7" stroke-width="2.0" stroke-dasharray="2 3" points="634.0,296.0 699.2,255.8 764.4,232.6 829.6,204.8 894.8,193.8"/>
+<circle cx="634.0" cy="296.0" r="3" fill="#7aa2f7"/>
+<circle cx="699.2" cy="255.8" r="3" fill="#7aa2f7"/>
+<circle cx="764.4" cy="232.6" r="3" fill="#7aa2f7"/>
+<circle cx="829.6" cy="204.8" r="3" fill="#7aa2f7"/>
+<circle cx="894.8" cy="193.8" r="3" fill="#7aa2f7"/>
+<line x1="894.8" y1="193.8" x2="966" y2="205.8" stroke="#7aa2f7" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.6"/>
+<text x="969" y="208.8" class="mono" font-size="9.8" font-weight="700" fill="#7aa2f7">Qwen3 prefix 4.63× (B32)</text>
+<polyline fill="none" stroke="#768390" stroke-width="1.5" stroke-dasharray="3 3" points="634.0,285.5 699.2,260.9 764.4,248.1 829.6,232.5 894.8,226.7"/>
+<circle cx="634.0" cy="285.5" r="3" fill="#768390"/>
+<circle cx="699.2" cy="260.9" r="3" fill="#768390"/>
+<circle cx="764.4" cy="248.1" r="3" fill="#768390"/>
+<circle cx="829.6" cy="232.5" r="3" fill="#768390"/>
+<circle cx="894.8" cy="226.7" r="3" fill="#768390"/>
+<line x1="894.8" y1="226.7" x2="966" y2="227.7" stroke="#768390" stroke-width="0.8" stroke-dasharray="2 2" opacity="0.6"/>
+<text x="969" y="230.7" class="mono" font-size="9.8" font-weight="500" fill="#768390">Qwen3 ragged 3.42× (B32)</text>
+<text x="640" y="302" class="mono" font-size="9.5" fill="#768390">B=1 dip: BGE 0.79× · Qwen3 prefix 0.87×</text>
+<rect x="28" y="364" width="544" height="288" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>
+<text x="44" y="386" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">SCENARIO 3</text>
+<text x="44" y="404" class="sans" font-size="13.5" font-weight="700" fill="#e6edf3">50,000-Request Simultaneous Burst (B = 32)</text>
+<text x="556" y="386" text-anchor="end" class="mono" font-size="10" fill="#768390">speedup vs each model's FIFO MPS</text>
+<line x1="256.9" y1="422" x2="256.9" y2="632" stroke="#768390" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="224" y="438" text-anchor="end" class="sans" font-size="10.8" font-weight="700" fill="#e6edf3">GTE · Metal 4 LRU (32.8% hit)</text>
+<rect x="234" y="427" width="208.5" height="14" rx="2.5" fill="#7aa2f7" opacity="1"/>
+<text x="556" y="438" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#7aa2f7">9.10× · 69.2s</text>
+<text x="224" y="464" text-anchor="end" class="sans" font-size="10.8" font-weight="700" fill="#e6edf3">Cascade · GTE → Qwen3 (top-3)</text>
+<rect x="234" y="453" width="178.7" height="14" rx="2.5" fill="#7aa2f7" opacity="1"/>
+<text x="556" y="464" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#7aa2f7">7.80× · 248.9s</text>
+<text x="224" y="490" text-anchor="end" class="sans" font-size="10.8" font-weight="400" fill="#9da7b3">GTE · Metal 4 Cold Ragged</text>
+<rect x="234" y="479" width="135.4" height="14" rx="2.5" fill="#7aa2f7" opacity="0.78"/>
+<text x="556" y="490" text-anchor="end" class="mono" font-size="10.2" font-weight="400" fill="#9da7b3">5.91× · 106.5s</text>
+<text x="224" y="516" text-anchor="end" class="sans" font-size="10.8" font-weight="700" fill="#e6edf3">Qwen3 · Shared Prefix KV</text>
+<rect x="234" y="505" width="119.1" height="14" rx="2.5" fill="#7aa2f7" opacity="1"/>
+<text x="556" y="516" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#7aa2f7">5.20× · 373.4s</text>
+<text x="224" y="542" text-anchor="end" class="sans" font-size="10.8" font-weight="400" fill="#9da7b3">BGE-M3 · Metal 4 Cold Ragged</text>
+<rect x="234" y="531" width="103.7" height="14" rx="2.5" fill="#7aa2f7" opacity="0.78"/>
+<text x="556" y="542" text-anchor="end" class="mono" font-size="10.2" font-weight="400" fill="#9da7b3">4.52× · 259.6s</text>
+<text x="224" y="568" text-anchor="end" class="sans" font-size="10.8" font-weight="400" fill="#9da7b3">Qwen3 · Metal 4 Cold Ragged</text>
+<rect x="234" y="557" width="95.7" height="14" rx="2.5" fill="#7aa2f7" opacity="0.78"/>
+<text x="556" y="568" text-anchor="end" class="mono" font-size="10.2" font-weight="400" fill="#9da7b3">4.18× · 464.9s</text>
+<text x="224" y="594" text-anchor="end" class="sans" font-size="10.8" font-weight="400" fill="#9da7b3">GTE · MPS Offline Sorted</text>
+<rect x="234" y="583" width="79.1" height="14" rx="2.5" fill="#3b434f" opacity="1"/>
+<text x="556" y="594" text-anchor="end" class="mono" font-size="10.2" font-weight="400" fill="#9da7b3">3.45× · 182.3s</text>
+<text x="224" y="620" text-anchor="end" class="sans" font-size="10.8" font-weight="400" fill="#9da7b3">FIFO PyTorch MPS Baseline</text>
+<rect x="234" y="609" width="22.9" height="14" rx="2.5" fill="#3b434f" opacity="1"/>
+<text x="556" y="620" text-anchor="end" class="mono" font-size="10.2" font-weight="400" fill="#9da7b3">1.00× · 629–1941s</text>
+<rect x="588" y="364" width="544" height="288" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>
+<text x="604" y="386" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">SCENARIO 4</text>
+<text x="604" y="404" class="sans" font-size="13.5" font-weight="700" fill="#e6edf3">1,000,000-Request Sustained Soak (30.5 min)</text>
+<text x="1116" y="386" text-anchor="end" class="mono" font-size="10" fill="#768390">gte-modernbert FP16 · B=32</text>
+<line x1="640" y1="555.2" x2="1108" y2="555.2" stroke="#1f2630" stroke-width="1"/>
+<text x="632" y="558.7" text-anchor="end" class="mono" font-size="10" fill="#768390">470</text>
+<line x1="640" y1="526.5" x2="1108" y2="526.5" stroke="#1f2630" stroke-width="1"/>
+<text x="632" y="530.0" text-anchor="end" class="mono" font-size="10" fill="#768390">500</text>
+<line x1="640" y1="497.8" x2="1108" y2="497.8" stroke="#1f2630" stroke-width="1"/>
+<text x="632" y="501.3" text-anchor="end" class="mono" font-size="10" fill="#768390">530</text>
+<line x1="640" y1="469.1" x2="1108" y2="469.1" stroke="#1f2630" stroke-width="1"/>
+<text x="632" y="472.6" text-anchor="end" class="mono" font-size="10" fill="#768390">560</text>
+<line x1="640" y1="440.4" x2="1108" y2="440.4" stroke="#1f2630" stroke-width="1"/>
+<text x="632" y="443.9" text-anchor="end" class="mono" font-size="10" fill="#768390">590</text>
+<line x1="640" y1="481.6" x2="1108" y2="481.6" stroke="#768390" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M 640.0,560.0 L 640.0,444.8 L 664.6,469.3 L 689.3,476.7 L 713.9,482.3 L 738.5,497.9 L 763.2,492.6 L 787.8,492.5 L 812.4,488.0 L 837.1,483.0 L 861.7,472.6 L 886.3,462.8 L 910.9,464.8 L 935.6,515.7 L 960.2,535.6 L 984.8,507.8 L 1009.5,464.7 L 1034.1,463.8 L 1058.7,466.7 L 1083.4,464.7 L 1108.0,466.6 L 1108.0,560.0 Z" fill="rgba(122,162,247,0.14)"/>
+<polyline fill="none" stroke="#7aa2f7" stroke-width="2.2" points="640.0,444.8 664.6,469.3 689.3,476.7 713.9,482.3 738.5,497.9 763.2,492.6 787.8,492.5 812.4,488.0 837.1,483.0 861.7,472.6 886.3,462.8 910.9,464.8 935.6,515.7 960.2,535.6 984.8,507.8 1009.5,464.7 1034.1,463.8 1058.7,466.7 1083.4,464.7 1108.0,466.6"/>
+<circle cx="640.0" cy="444.8" r="3.8" fill="#7aa2f7"/>
+<circle cx="664.6" cy="469.3" r="2.2" fill="#7aa2f7"/>
+<circle cx="689.3" cy="476.7" r="2.2" fill="#7aa2f7"/>
+<circle cx="713.9" cy="482.3" r="2.2" fill="#7aa2f7"/>
+<circle cx="738.5" cy="497.9" r="2.2" fill="#7aa2f7"/>
+<circle cx="763.2" cy="492.6" r="2.2" fill="#7aa2f7"/>
+<circle cx="787.8" cy="492.5" r="2.2" fill="#7aa2f7"/>
+<circle cx="812.4" cy="488.0" r="2.2" fill="#7aa2f7"/>
+<circle cx="837.1" cy="483.0" r="2.2" fill="#7aa2f7"/>
+<circle cx="861.7" cy="472.6" r="2.2" fill="#7aa2f7"/>
+<circle cx="886.3" cy="462.8" r="2.2" fill="#7aa2f7"/>
+<circle cx="910.9" cy="464.8" r="2.2" fill="#7aa2f7"/>
+<circle cx="935.6" cy="515.7" r="2.2" fill="#7aa2f7"/>
+<circle cx="960.2" cy="535.6" r="3.8" fill="#7aa2f7"/>
+<circle cx="984.8" cy="507.8" r="2.2" fill="#7aa2f7"/>
+<circle cx="1009.5" cy="464.7" r="2.2" fill="#7aa2f7"/>
+<circle cx="1034.1" cy="463.8" r="2.2" fill="#7aa2f7"/>
+<circle cx="1058.7" cy="466.7" r="2.2" fill="#7aa2f7"/>
+<circle cx="1083.4" cy="464.7" r="2.2" fill="#7aa2f7"/>
+<circle cx="1108.0" cy="466.6" r="3.8" fill="#7aa2f7"/>
+<text x="644.0" y="436.8" class="mono" font-size="10" font-weight="700" fill="#7aa2f7">585.4 req/s (50k)</text>
+<text x="960.2" y="550.6" text-anchor="middle" class="mono" font-size="9.8" fill="#9da7b3">490.5 fan dip (700k)</text>
+<text x="1108.0" y="457.6" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#7aa2f7">562.6 (-3.89%)</text>
+<text x="1108.0" y="494.6" text-anchor="end" class="mono" font-size="9.2" fill="#768390">avg 546.9 · p99.9 89.8ms</text>
+<rect x="640" y="578" width="468" height="32" rx="4" fill="#1a2029" stroke="#262c36" stroke-width="0.9"/>
+<line x1="641" y1="599" x2="1107" y2="599" stroke="#9da7b3" stroke-width="1.8"/>
+<text x="650" y="592" class="mono" font-size="10" fill="#e6edf3">Metal GPU alloc: 511.7 MB flat (0.0 MB leak)</text>
+<text x="1098" y="592" text-anchor="end" class="mono" font-size="10" fill="#9da7b3">RSS: 414.4 → 417.0 MB</text>
+<text x="640.0" y="626" text-anchor="middle" class="mono" font-size="10" fill="#768390">50k</text>
+<text x="738.5" y="626" text-anchor="middle" class="mono" font-size="10" fill="#768390">250k</text>
+<text x="861.7" y="626" text-anchor="middle" class="mono" font-size="10" fill="#768390">500k</text>
+<text x="960.2" y="626" text-anchor="middle" class="mono" font-size="10" fill="#768390">700k</text>
+<text x="1108.0" y="626" text-anchor="middle" class="mono" font-size="10" fill="#768390">1M</text>
+<rect x="28" y="668" width="1104" height="118" rx="8" fill="#131820" stroke="#262c36" stroke-width="1"/>
+<text x="44" y="690" class="mono" font-size="10" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">EVALUATION PARITY — 1,471 QUERIES · 27,106 JUDGED PAIRS (MS MARCO v1.1 + BEIR SCIFACT / NFCORPUS / FIQA)</text>
+<text x="1116" y="690" text-anchor="end" class="mono" font-size="10" fill="#768390">BM25 first-stage BEIR avg: 0.3987</text>
+<line x1="44" y1="700" x2="1116" y2="700" stroke="#1f2630" stroke-width="1"/>
+<text x="44.0" y="720" class="sans" font-size="11.5" font-weight="700" fill="#e6edf3">gte-reranker-modernbert (149M)</text>
+<text x="44.0" y="739" class="mono" font-size="10" fill="#9da7b3">MS MARCO: 0.7166 vs 0.7166 FP32</text>
+<text x="44.0" y="756" class="mono" font-size="10" font-weight="600" fill="#7aa2f7">BEIR 3-set avg: 0.4690 FP16 · 0.4695 INT8</text>
+<text x="44.0" y="772" class="mono" font-size="9.5" fill="#768390">SciFact 0.7384 vs 0.7383 FP32 (7.47×)</text>
+<line x1="302.0" y1="708" x2="302.0" y2="774" stroke="#1f2630" stroke-width="1"/>
+<text x="312.0" y="720" class="sans" font-size="11.5" font-weight="700" fill="#e6edf3">bge-reranker-v2-m3 (568M)</text>
+<text x="312.0" y="739" class="mono" font-size="10" fill="#9da7b3">MS MARCO: 0.7358 vs 0.7377 FP32</text>
+<text x="312.0" y="756" class="mono" font-size="10" font-weight="600" fill="#7aa2f7">BEIR 3-set avg: 0.4569 FP16 · 0.4571 INT8</text>
+<text x="312.0" y="772" class="mono" font-size="9.5" fill="#768390">SciFact exact 0.7228 vs 0.7228 (5.20×)</text>
+<line x1="570.0" y1="708" x2="570.0" y2="774" stroke="#1f2630" stroke-width="1"/>
+<text x="580.0" y="720" class="sans" font-size="11.5" font-weight="700" fill="#e6edf3">Qwen3-Reranker-0.6B (596M)</text>
+<text x="580.0" y="739" class="mono" font-size="10" fill="#9da7b3">MS MARCO: 0.6686 vs 0.6687 FP32</text>
+<text x="580.0" y="756" class="mono" font-size="10" font-weight="600" fill="#7aa2f7">BEIR 3-set avg: 0.4661 Prefix KV</text>
+<text x="580.0" y="772" class="mono" font-size="9.5" fill="#768390">NFCorpus 0.3452 (highest single model)</text>
+<line x1="838.0" y1="708" x2="838.0" y2="774" stroke="#1f2630" stroke-width="1"/>
+<text x="848.0" y="720" class="sans" font-size="11.5" font-weight="700" fill="#e6edf3">2-Stage Cascade (GTE → Qwen3)</text>
+<text x="848.0" y="739" class="mono" font-size="10" fill="#9da7b3">Escalates top-5 / 20 docs (25% pairs)</text>
+<text x="848.0" y="756" class="mono" font-size="10" font-weight="600" fill="#7aa2f7">BEIR 3-set avg: 0.4672 (+0.0685 vs BM25)</text>
+<text x="848.0" y="772" class="mono" font-size="9.5" fill="#768390">SciFact 0.7432 (beats both, 1.95× faster)</text>
+</svg>
