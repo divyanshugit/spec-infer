@@ -1,0 +1,245 @@
+{
+  "top_k_candidates": 20,
+  "datasets": {
+    "scifact": {
+      "hf_name": "mteb/scifact",
+      "num_corpus_docs": 5183,
+      "num_queries": 300,
+      "num_pairs": 6000,
+      "mean_tokens_gte": 351.5,
+      "mean_tokens_bge": 415.8,
+      "bm25": {
+        "ndcg_at_10": 0.6588,
+        "mrr_at_10": 0.6288,
+        "num_queries": 300
+      },
+      "models": {
+        "gte_modernbert_fp16": {
+          "ndcg_at_10": 0.7384,
+          "mrr_at_10": 0.7187,
+          "num_queries": 300,
+          "elapsed_sec": 25.73,
+          "pairs_per_sec": 233.2,
+          "ms_per_query_20docs": 85.78
+        },
+        "gte_modernbert_int8": {
+          "ndcg_at_10": 0.7397,
+          "mrr_at_10": 0.7201,
+          "num_queries": 300,
+          "elapsed_sec": 29.39,
+          "pairs_per_sec": 204.2,
+          "ms_per_query_20docs": 97.96
+        },
+        "bge_m3_fp16": {
+          "ndcg_at_10": 0.7228,
+          "mrr_at_10": 0.6997,
+          "num_queries": 300,
+          "elapsed_sec": 81.81,
+          "pairs_per_sec": 73.3,
+          "ms_per_query_20docs": 272.7
+        },
+        "bge_m3_int8": {
+          "ndcg_at_10": 0.7232,
+          "mrr_at_10": 0.7012,
+          "num_queries": 300,
+          "elapsed_sec": 96.83,
+          "pairs_per_sec": 62.0,
+          "ms_per_query_20docs": 322.78
+        },
+        "qwen3_prefix_fp16": {
+          "ndcg_at_10": 0.7368,
+          "mrr_at_10": 0.7165,
+          "num_queries": 300,
+          "elapsed_sec": 106.19,
+          "pairs_per_sec": 56.5,
+          "ms_per_query_20docs": 353.95
+        },
+        "cascade_gte_to_qwen3_top5": {
+          "ndcg_at_10": 0.7432,
+          "mrr_at_10": 0.7268,
+          "num_queries": 300,
+          "escalation_pct": 25.0,
+          "elapsed_sec": 54.42,
+          "ms_per_query_20docs": 181.4,
+          "speedup_vs_qwen3_prefix": 1.95
+        },
+        "qwen3_prefix_int8": {
+          "ndcg_at_10": 0.7375,
+          "mrr_at_10": 0.7174,
+          "num_queries": 300,
+          "elapsed_sec": 120.56,
+          "pairs_per_sec": 49.8,
+          "ms_per_query_20docs": 401.87
+        },
+        "gte_modernbert_torch_mps_fp32": {
+          "ndcg_at_10": 0.7383,
+          "mrr_at_10": 0.7187,
+          "num_queries": 300,
+          "elapsed_sec": 192.23,
+          "ms_per_query_20docs": 640.76
+        },
+        "bge_m3_torch_mps_fp32": {
+          "ndcg_at_10": 0.7228,
+          "mrr_at_10": 0.6997,
+          "num_queries": 300,
+          "elapsed_sec": 425.52,
+          "ms_per_query_20docs": 1418.41
+        }
+      }
+    },
+    "nfcorpus": {
+      "hf_name": "mteb/nfcorpus",
+      "num_corpus_docs": 3633,
+      "num_queries": 323,
+      "num_pairs": 6460,
+      "mean_tokens_gte": 339.8,
+      "mean_tokens_bge": 395.2,
+      "bm25": {
+        "ndcg_at_10": 0.3065,
+        "mrr_at_10": 0.5088,
+        "num_queries": 323
+      },
+      "models": {
+        "gte_modernbert_fp16": {
+          "ndcg_at_10": 0.3357,
+          "mrr_at_10": 0.56,
+          "num_queries": 323,
+          "elapsed_sec": 28.54,
+          "pairs_per_sec": 226.4,
+          "ms_per_query_20docs": 88.35
+        },
+        "gte_modernbert_int8": {
+          "ndcg_at_10": 0.3364,
+          "mrr_at_10": 0.5618,
+          "num_queries": 323,
+          "elapsed_sec": 30.56,
+          "pairs_per_sec": 211.4,
+          "ms_per_query_20docs": 94.6
+        },
+        "bge_m3_fp16": {
+          "ndcg_at_10": 0.3258,
+          "mrr_at_10": 0.539,
+          "num_queries": 323,
+          "elapsed_sec": 86.02,
+          "pairs_per_sec": 75.1,
+          "ms_per_query_20docs": 266.33
+        },
+        "bge_m3_int8": {
+          "ndcg_at_10": 0.3263,
+          "mrr_at_10": 0.5419,
+          "num_queries": 323,
+          "elapsed_sec": 98.63,
+          "pairs_per_sec": 65.5,
+          "ms_per_query_20docs": 305.37
+        },
+        "qwen3_prefix_fp16": {
+          "ndcg_at_10": 0.3452,
+          "mrr_at_10": 0.5633,
+          "num_queries": 323,
+          "elapsed_sec": 116.85,
+          "pairs_per_sec": 55.3,
+          "ms_per_query_20docs": 361.76
+        },
+        "cascade_gte_to_qwen3_top5": {
+          "ndcg_at_10": 0.3351,
+          "mrr_at_10": 0.5594,
+          "num_queries": 323,
+          "escalation_pct": 25.0,
+          "elapsed_sec": 60.84,
+          "ms_per_query_20docs": 188.35,
+          "speedup_vs_qwen3_prefix": 1.92
+        },
+        "qwen3_prefix_int8": {
+          "ndcg_at_10": 0.3441,
+          "mrr_at_10": 0.5621,
+          "num_queries": 323,
+          "elapsed_sec": 134.76,
+          "pairs_per_sec": 47.9,
+          "ms_per_query_20docs": 417.22
+        }
+      }
+    },
+    "fiqa": {
+      "hf_name": "mteb/fiqa",
+      "num_corpus_docs": 57638,
+      "num_queries": 648,
+      "num_pairs": 12960,
+      "mean_tokens_gte": 332.4,
+      "mean_tokens_bge": 352.6,
+      "bm25": {
+        "ndcg_at_10": 0.2309,
+        "mrr_at_10": 0.2861,
+        "num_queries": 648
+      },
+      "models": {
+        "gte_modernbert_fp16": {
+          "ndcg_at_10": 0.333,
+          "mrr_at_10": 0.4327,
+          "num_queries": 648,
+          "elapsed_sec": 57.16,
+          "pairs_per_sec": 226.7,
+          "ms_per_query_20docs": 88.21
+        },
+        "gte_modernbert_int8": {
+          "ndcg_at_10": 0.3324,
+          "mrr_at_10": 0.4317,
+          "num_queries": 648,
+          "elapsed_sec": 60.65,
+          "pairs_per_sec": 213.7,
+          "ms_per_query_20docs": 93.6
+        },
+        "bge_m3_fp16": {
+          "ndcg_at_10": 0.322,
+          "mrr_at_10": 0.4216,
+          "num_queries": 648,
+          "elapsed_sec": 152.91,
+          "pairs_per_sec": 84.8,
+          "ms_per_query_20docs": 235.96
+        },
+        "bge_m3_int8": {
+          "ndcg_at_10": 0.3218,
+          "mrr_at_10": 0.4212,
+          "num_queries": 648,
+          "elapsed_sec": 175.48,
+          "pairs_per_sec": 73.9,
+          "ms_per_query_20docs": 270.81
+        },
+        "qwen3_prefix_fp16": {
+          "ndcg_at_10": 0.3162,
+          "mrr_at_10": 0.4129,
+          "num_queries": 648,
+          "elapsed_sec": 207.88,
+          "pairs_per_sec": 62.3,
+          "ms_per_query_20docs": 320.8
+        },
+        "cascade_gte_to_qwen3_top5": {
+          "ndcg_at_10": 0.3233,
+          "mrr_at_10": 0.4211,
+          "num_queries": 648,
+          "escalation_pct": 25.0,
+          "elapsed_sec": 109.61,
+          "ms_per_query_20docs": 169.16,
+          "speedup_vs_qwen3_prefix": 1.9
+        },
+        "qwen3_prefix_int8": {
+          "ndcg_at_10": 0.314,
+          "mrr_at_10": 0.4082,
+          "num_queries": 648,
+          "elapsed_sec": 252.58,
+          "pairs_per_sec": 51.3,
+          "ms_per_query_20docs": 389.78
+        }
+      }
+    }
+  },
+  "beir_avg_ndcg_at_10": {
+    "bm25": 0.3987,
+    "gte_modernbert_fp16": 0.469,
+    "gte_modernbert_int8": 0.4695,
+    "bge_m3_fp16": 0.4569,
+    "bge_m3_int8": 0.4571,
+    "qwen3_prefix_fp16": 0.4661,
+    "qwen3_prefix_int8": 0.4652,
+    "cascade_gte_to_qwen3_top5": 0.4672
+  }
+}

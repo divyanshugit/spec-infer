@@ -1,0 +1,812 @@
+{
+  "models": {
+    "gte_modernbert": {
+      "batches": {
+        "1": {
+          "torch_mps_fp16": {
+            "p50_ms": 4.838,
+            "p95_ms": 12.969,
+            "p99_ms": 13.835,
+            "mean_ms": 5.758,
+            "rps": 173.7,
+            "pad_waste_pct": 0.0
+          },
+          "mlx_fp16": {
+            "p50_ms": 9.985,
+            "p95_ms": 14.615,
+            "p99_ms": 14.784,
+            "mean_ms": 9.745,
+            "rps": 102.6
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 3.448,
+            "p95_ms": 7.891,
+            "p99_ms": 8.774,
+            "mean_ms": 3.951,
+            "rps": 253.1,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 4.063,
+            "p95_ms": 9.682,
+            "p99_ms": 10.312,
+            "mean_ms": 4.775,
+            "rps": 209.4,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "4": {
+          "torch_mps_fp16": {
+            "p50_ms": 18.642,
+            "p95_ms": 48.363,
+            "p99_ms": 52.968,
+            "mean_ms": 24.634,
+            "rps": 162.4,
+            "pad_waste_pct": 34.4
+          },
+          "mlx_fp16": {
+            "p50_ms": 18.928,
+            "p95_ms": 39.117,
+            "p99_ms": 40.107,
+            "mean_ms": 22.678,
+            "rps": 176.4
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 9.191,
+            "p95_ms": 13.997,
+            "p99_ms": 14.618,
+            "mean_ms": 9.604,
+            "rps": 416.5,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 11.059,
+            "p95_ms": 15.901,
+            "p99_ms": 16.499,
+            "mean_ms": 11.181,
+            "rps": 357.7,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "8": {
+          "torch_mps_fp16": {
+            "p50_ms": 50.932,
+            "p95_ms": 98.968,
+            "p99_ms": 109.147,
+            "mean_ms": 57.428,
+            "rps": 139.3,
+            "pad_waste_pct": 46.4
+          },
+          "mlx_fp16": {
+            "p50_ms": 40.541,
+            "p95_ms": 73.509,
+            "p99_ms": 79.882,
+            "mean_ms": 45.938,
+            "rps": 174.1
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 15.962,
+            "p95_ms": 20.679,
+            "p99_ms": 22.022,
+            "mean_ms": 16.141,
+            "rps": 495.6,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 16.506,
+            "p95_ms": 22.76,
+            "p99_ms": 23.576,
+            "mean_ms": 17.581,
+            "rps": 455.0,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "16": {
+          "torch_mps_fp16": {
+            "p50_ms": 152.517,
+            "p95_ms": 247.795,
+            "p99_ms": 253.043,
+            "mean_ms": 156.767,
+            "rps": 102.1,
+            "pad_waste_pct": 57.8
+          },
+          "mlx_fp16": {
+            "p50_ms": 121.136,
+            "p95_ms": 1056.106,
+            "p99_ms": 1780.654,
+            "mean_ms": 308.254,
+            "rps": 51.9
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 31.626,
+            "p95_ms": 38.678,
+            "p99_ms": 39.437,
+            "mean_ms": 32.435,
+            "rps": 493.3,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 34.781,
+            "p95_ms": 41.562,
+            "p99_ms": 42.237,
+            "mean_ms": 35.378,
+            "rps": 452.3,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "32": {
+          "torch_mps_fp16": {
+            "p50_ms": 381.385,
+            "p95_ms": 536.093,
+            "p99_ms": 541.121,
+            "mean_ms": 399.227,
+            "rps": 80.2,
+            "pad_waste_pct": 65.7
+          },
+          "mlx_fp16": {
+            "p50_ms": 300.88,
+            "p95_ms": 453.093,
+            "p99_ms": 473.688,
+            "mean_ms": 298.489,
+            "rps": 107.2
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 71.107,
+            "p95_ms": 88.778,
+            "p99_ms": 97.927,
+            "mean_ms": 71.571,
+            "rps": 447.1,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 81.773,
+            "p95_ms": 93.897,
+            "p99_ms": 96.512,
+            "mean_ms": 79.9,
+            "rps": 400.5,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "64": {
+          "torch_mps_fp16": {
+            "p50_ms": 1089.47,
+            "p95_ms": 1162.957,
+            "p99_ms": 1178.685,
+            "mean_ms": 1040.348,
+            "rps": 61.5,
+            "pad_waste_pct": 72.8
+          },
+          "mlx_fp16": {
+            "p50_ms": 708.937,
+            "p95_ms": 742.776,
+            "p99_ms": 749.063,
+            "mean_ms": 679.347,
+            "rps": 94.2
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 149.488,
+            "p95_ms": 166.216,
+            "p99_ms": 167.209,
+            "mean_ms": 153.328,
+            "rps": 417.4,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 154.307,
+            "p95_ms": 165.555,
+            "p99_ms": 166.571,
+            "mean_ms": 152.2,
+            "rps": 420.5,
+            "pad_waste_pct": 0.0
+          }
+        }
+      }
+    },
+    "bge_m3": {
+      "batches": {
+        "1": {
+          "torch_mps_fp16": {
+            "p50_ms": 5.906,
+            "p95_ms": 8.828,
+            "p99_ms": 12.169,
+            "mean_ms": 6.657,
+            "rps": 150.2,
+            "pad_waste_pct": 0.0
+          },
+          "mlx_fp16": {
+            "p50_ms": 19.697,
+            "p95_ms": 22.336,
+            "p99_ms": 26.018,
+            "mean_ms": 19.706,
+            "rps": 50.7
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 7.654,
+            "p95_ms": 11.323,
+            "p99_ms": 15.383,
+            "mean_ms": 8.392,
+            "rps": 119.2,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 7.733,
+            "p95_ms": 11.523,
+            "p99_ms": 15.599,
+            "mean_ms": 8.593,
+            "rps": 116.4,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "4": {
+          "torch_mps_fp16": {
+            "p50_ms": 27.414,
+            "p95_ms": 74.771,
+            "p99_ms": 78.539,
+            "mean_ms": 38.876,
+            "rps": 102.9,
+            "pad_waste_pct": 36.5
+          },
+          "mlx_fp16": {
+            "p50_ms": 42.484,
+            "p95_ms": 87.319,
+            "p99_ms": 88.618,
+            "mean_ms": 52.777,
+            "rps": 75.8
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 20.573,
+            "p95_ms": 34.503,
+            "p99_ms": 36.396,
+            "mean_ms": 23.077,
+            "rps": 173.3,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 21.756,
+            "p95_ms": 37.017,
+            "p99_ms": 40.395,
+            "mean_ms": 24.738,
+            "rps": 161.7,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "8": {
+          "torch_mps_fp16": {
+            "p50_ms": 168.558,
+            "p95_ms": 206.552,
+            "p99_ms": 210.042,
+            "mean_ms": 144.702,
+            "rps": 55.3,
+            "pad_waste_pct": 53.7
+          },
+          "mlx_fp16": {
+            "p50_ms": 172.295,
+            "p95_ms": 195.896,
+            "p99_ms": 198.773,
+            "mean_ms": 144.938,
+            "rps": 55.2
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 50.343,
+            "p95_ms": 68.287,
+            "p99_ms": 71.59,
+            "mean_ms": 49.927,
+            "rps": 160.2,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 53.218,
+            "p95_ms": 71.782,
+            "p99_ms": 71.879,
+            "mean_ms": 52.208,
+            "rps": 153.2,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "16": {
+          "torch_mps_fp16": {
+            "p50_ms": 398.107,
+            "p95_ms": 415.964,
+            "p99_ms": 416.243,
+            "mean_ms": 353.856,
+            "rps": 45.2,
+            "pad_waste_pct": 65.1
+          },
+          "mlx_fp16": {
+            "p50_ms": 361.943,
+            "p95_ms": 386.895,
+            "p99_ms": 396.319,
+            "mean_ms": 326.99,
+            "rps": 48.9
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 91.985,
+            "p95_ms": 121.112,
+            "p99_ms": 121.618,
+            "mean_ms": 92.469,
+            "rps": 173.0,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 101.261,
+            "p95_ms": 130.217,
+            "p99_ms": 132.378,
+            "mean_ms": 101.846,
+            "rps": 157.1,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "32": {
+          "torch_mps_fp16": {
+            "p50_ms": 839.881,
+            "p95_ms": 872.739,
+            "p99_ms": 880.064,
+            "mean_ms": 758.591,
+            "rps": 42.2,
+            "pad_waste_pct": 68.4
+          },
+          "mlx_fp16": {
+            "p50_ms": 789.784,
+            "p95_ms": 917.458,
+            "p99_ms": 962.898,
+            "mean_ms": 755.072,
+            "rps": 42.4
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 162.23,
+            "p95_ms": 216.119,
+            "p99_ms": 221.461,
+            "mean_ms": 170.213,
+            "rps": 188.0,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 180.766,
+            "p95_ms": 241.109,
+            "p99_ms": 248.213,
+            "mean_ms": 191.318,
+            "rps": 167.3,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "64": {
+          "torch_mps_fp16": {
+            "p50_ms": 1694.141,
+            "p95_ms": 1753.6,
+            "p99_ms": 1760.432,
+            "mean_ms": 1663.808,
+            "rps": 38.5,
+            "pad_waste_pct": 70.8
+          },
+          "mlx_fp16": {
+            "p50_ms": 1471.889,
+            "p95_ms": 1495.673,
+            "p99_ms": 1501.324,
+            "mean_ms": 1424.384,
+            "rps": 44.9
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 335.41,
+            "p95_ms": 399.097,
+            "p99_ms": 400.9,
+            "mean_ms": 351.843,
+            "rps": 181.9,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 427.98,
+            "p95_ms": 474.83,
+            "p99_ms": 483.803,
+            "mean_ms": 425.697,
+            "rps": 150.3,
+            "pad_waste_pct": 0.0
+          }
+        }
+      }
+    },
+    "qwen3_reranker": {
+      "batches": {
+        "1": {
+          "torch_mps_fp16": {
+            "p50_ms": 18.295,
+            "p95_ms": 25.237,
+            "p99_ms": 34.184,
+            "mean_ms": 19.756,
+            "rps": 50.6,
+            "pad_waste_pct": 0.0
+          },
+          "mlx_fp16": {
+            "p50_ms": 27.63,
+            "p95_ms": 33.933,
+            "p99_ms": 39.304,
+            "mean_ms": 28.323,
+            "rps": 35.3
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 11.713,
+            "p95_ms": 15.194,
+            "p99_ms": 19.791,
+            "mean_ms": 12.301,
+            "rps": 81.3,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 13.757,
+            "p95_ms": 18.548,
+            "p99_ms": 23.895,
+            "mean_ms": 14.352,
+            "rps": 69.7,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "4": {
+          "torch_mps_fp16": {
+            "p50_ms": 78.223,
+            "p95_ms": 132.005,
+            "p99_ms": 168.594,
+            "mean_ms": 85.519,
+            "rps": 46.8,
+            "pad_waste_pct": 22.6
+          },
+          "mlx_fp16": {
+            "p50_ms": 72.734,
+            "p95_ms": 112.71,
+            "p99_ms": 122.345,
+            "mean_ms": 76.889,
+            "rps": 52.0
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 39.702,
+            "p95_ms": 45.205,
+            "p99_ms": 69.749,
+            "mean_ms": 40.868,
+            "rps": 97.9,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 45.458,
+            "p95_ms": 52.59,
+            "p99_ms": 81.804,
+            "mean_ms": 46.425,
+            "rps": 86.2,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "8": {
+          "torch_mps_fp16": {
+            "p50_ms": 185.339,
+            "p95_ms": 353.894,
+            "p99_ms": 360.257,
+            "mean_ms": 202.008,
+            "rps": 39.6,
+            "pad_waste_pct": 29.4
+          },
+          "mlx_fp16": {
+            "p50_ms": 134.541,
+            "p95_ms": 248.31,
+            "p99_ms": 264.299,
+            "mean_ms": 147.547,
+            "rps": 54.2
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 86.344,
+            "p95_ms": 105.241,
+            "p99_ms": 135.712,
+            "mean_ms": 88.851,
+            "rps": 90.0,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 84.803,
+            "p95_ms": 110.528,
+            "p99_ms": 136.569,
+            "mean_ms": 88.025,
+            "rps": 90.9,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "16": {
+          "torch_mps_fp16": {
+            "p50_ms": 498.899,
+            "p95_ms": 750.563,
+            "p99_ms": 753.76,
+            "mean_ms": 513.293,
+            "rps": 31.2,
+            "pad_waste_pct": 41.5
+          },
+          "mlx_fp16": {
+            "p50_ms": 320.02,
+            "p95_ms": 2096.276,
+            "p99_ms": 4451.017,
+            "mean_ms": 673.537,
+            "rps": 23.8
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 158.175,
+            "p95_ms": 183.996,
+            "p99_ms": 184.231,
+            "mean_ms": 159.83,
+            "rps": 100.1,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 175.032,
+            "p95_ms": 200.149,
+            "p99_ms": 208.448,
+            "mean_ms": 175.797,
+            "rps": 91.0,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "32": {
+          "torch_mps_fp16": {
+            "p50_ms": 1529.889,
+            "p95_ms": 1637.754,
+            "p99_ms": 1660.171,
+            "mean_ms": 1391.627,
+            "rps": 23.0,
+            "pad_waste_pct": 54.7
+          },
+          "mlx_fp16": {
+            "p50_ms": 1009.242,
+            "p95_ms": 1293.304,
+            "p99_ms": 1610.346,
+            "mean_ms": 958.53,
+            "rps": 33.4
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 345.989,
+            "p95_ms": 380.634,
+            "p99_ms": 382.143,
+            "mean_ms": 346.202,
+            "rps": 92.4,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 392.977,
+            "p95_ms": 428.773,
+            "p99_ms": 430.797,
+            "mean_ms": 391.488,
+            "rps": 81.7,
+            "pad_waste_pct": 0.0
+          }
+        },
+        "64": {
+          "torch_mps_fp16": {
+            "p50_ms": 3185.046,
+            "p95_ms": 3512.326,
+            "p99_ms": 3551.635,
+            "mean_ms": 3150.789,
+            "rps": 20.3,
+            "pad_waste_pct": 59.6
+          },
+          "mlx_fp16": {
+            "p50_ms": 2097.773,
+            "p95_ms": 2128.065,
+            "p99_ms": 2133.479,
+            "mean_ms": 2034.543,
+            "rps": 31.5
+          },
+          "cpp_metal_fp16": {
+            "p50_ms": 726.816,
+            "p95_ms": 835.32,
+            "p99_ms": 850.776,
+            "mean_ms": 727.576,
+            "rps": 88.0,
+            "pad_waste_pct": 0.0
+          },
+          "cpp_metal_int8": {
+            "p50_ms": 826.22,
+            "p95_ms": 937.483,
+            "p99_ms": 946.793,
+            "mean_ms": 833.653,
+            "rps": 76.8,
+            "pad_waste_pct": 0.0
+          }
+        }
+      }
+    }
+  },
+  "qwen3_query_prefix_scaling": {
+    "1": {
+      "torch_mps_fp16": {
+        "p50_ms": 18.739,
+        "p95_ms": 30.251,
+        "p99_ms": 37.615,
+        "mean_ms": 20.393,
+        "rps": 49.0,
+        "pad_waste_pct": 0.0
+      },
+      "cpp_metal_fp16_ragged": {
+        "p50_ms": 15.186,
+        "p95_ms": 21.496,
+        "p99_ms": 28.343,
+        "mean_ms": 16.289,
+        "rps": 61.4
+      },
+      "cpp_metal_fp16_prefix": {
+        "p50_ms": 21.643,
+        "p95_ms": 29.329,
+        "p99_ms": 36.945,
+        "mean_ms": 23.465,
+        "rps": 42.6,
+        "speedup_vs_ragged": 0.694
+      },
+      "cpp_metal_int8_ragged": {
+        "p50_ms": 13.631,
+        "p95_ms": 21.593,
+        "p99_ms": 26.469,
+        "mean_ms": 14.868,
+        "rps": 67.3
+      },
+      "cpp_metal_int8_prefix": {
+        "p50_ms": 18.573,
+        "p95_ms": 25.161,
+        "p99_ms": 33.85,
+        "mean_ms": 20.246,
+        "rps": 49.4,
+        "speedup_vs_ragged": 0.734
+      }
+    },
+    "4": {
+      "torch_mps_fp16": {
+        "p50_ms": 112.087,
+        "p95_ms": 177.992,
+        "p99_ms": 180.436,
+        "mean_ms": 121.704,
+        "rps": 32.9,
+        "pad_waste_pct": 31.6
+      },
+      "cpp_metal_fp16_ragged": {
+        "p50_ms": 53.882,
+        "p95_ms": 77.587,
+        "p99_ms": 78.294,
+        "mean_ms": 56.281,
+        "rps": 71.1
+      },
+      "cpp_metal_fp16_prefix": {
+        "p50_ms": 48.515,
+        "p95_ms": 75.091,
+        "p99_ms": 77.717,
+        "mean_ms": 51.771,
+        "rps": 77.3,
+        "speedup_vs_ragged": 1.087
+      },
+      "cpp_metal_int8_ragged": {
+        "p50_ms": 52.528,
+        "p95_ms": 81.089,
+        "p99_ms": 82.132,
+        "mean_ms": 57.061,
+        "rps": 70.1
+      },
+      "cpp_metal_int8_prefix": {
+        "p50_ms": 49.284,
+        "p95_ms": 76.54,
+        "p99_ms": 77.105,
+        "mean_ms": 51.218,
+        "rps": 78.1,
+        "speedup_vs_ragged": 1.114
+      }
+    },
+    "8": {
+      "torch_mps_fp16": {
+        "p50_ms": 300.122,
+        "p95_ms": 369.247,
+        "p99_ms": 373.535,
+        "mean_ms": 286.526,
+        "rps": 27.9,
+        "pad_waste_pct": 38.4
+      },
+      "cpp_metal_fp16_ragged": {
+        "p50_ms": 105.192,
+        "p95_ms": 145.745,
+        "p99_ms": 147.839,
+        "mean_ms": 109.025,
+        "rps": 73.4
+      },
+      "cpp_metal_fp16_prefix": {
+        "p50_ms": 82.69,
+        "p95_ms": 126.84,
+        "p99_ms": 131.172,
+        "mean_ms": 89.625,
+        "rps": 89.3,
+        "speedup_vs_ragged": 1.217
+      },
+      "cpp_metal_int8_ragged": {
+        "p50_ms": 112.083,
+        "p95_ms": 170.933,
+        "p99_ms": 181.592,
+        "mean_ms": 119.965,
+        "rps": 66.7
+      },
+      "cpp_metal_int8_prefix": {
+        "p50_ms": 84.959,
+        "p95_ms": 141.681,
+        "p99_ms": 155.109,
+        "mean_ms": 96.84,
+        "rps": 82.6,
+        "speedup_vs_ragged": 1.238
+      }
+    },
+    "16": {
+      "torch_mps_fp16": {
+        "p50_ms": 746.836,
+        "p95_ms": 791.476,
+        "p99_ms": 796.728,
+        "mean_ms": 690.817,
+        "rps": 23.2,
+        "pad_waste_pct": 47.6
+      },
+      "cpp_metal_fp16_ragged": {
+        "p50_ms": 209.537,
+        "p95_ms": 269.521,
+        "p99_ms": 270.343,
+        "mean_ms": 214.932,
+        "rps": 74.4
+      },
+      "cpp_metal_fp16_prefix": {
+        "p50_ms": 157.316,
+        "p95_ms": 213.952,
+        "p99_ms": 215.177,
+        "mean_ms": 163.299,
+        "rps": 98.0,
+        "speedup_vs_ragged": 1.317
+      },
+      "cpp_metal_int8_ragged": {
+        "p50_ms": 218.372,
+        "p95_ms": 278.093,
+        "p99_ms": 283.217,
+        "mean_ms": 224.963,
+        "rps": 71.1
+      },
+      "cpp_metal_int8_prefix": {
+        "p50_ms": 163.772,
+        "p95_ms": 219.936,
+        "p99_ms": 221.892,
+        "mean_ms": 169.114,
+        "rps": 94.6,
+        "speedup_vs_ragged": 1.331
+      }
+    },
+    "32": {
+      "torch_mps_fp16": {
+        "p50_ms": 1551.978,
+        "p95_ms": 1655.043,
+        "p99_ms": 1659.418,
+        "mean_ms": 1453.811,
+        "rps": 22.0,
+        "pad_waste_pct": 47.6
+      },
+      "cpp_metal_fp16_ragged": {
+        "p50_ms": 432.521,
+        "p95_ms": 522.561,
+        "p99_ms": 585.761,
+        "mean_ms": 425.782,
+        "rps": 75.2
+      },
+      "cpp_metal_fp16_prefix": {
+        "p50_ms": 320.264,
+        "p95_ms": 430.804,
+        "p99_ms": 450.042,
+        "mean_ms": 313.951,
+        "rps": 101.9,
+        "speedup_vs_ragged": 1.355
+      },
+      "cpp_metal_int8_ragged": {
+        "p50_ms": 455.123,
+        "p95_ms": 561.22,
+        "p99_ms": 581.767,
+        "mean_ms": 463.951,
+        "rps": 69.0
+      },
+      "cpp_metal_int8_prefix": {
+        "p50_ms": 327.416,
+        "p95_ms": 440.727,
+        "p99_ms": 452.337,
+        "mean_ms": 335.634,
+        "rps": 95.3,
+        "speedup_vs_ragged": 1.381
+      }
+    }
+  }
+}
