@@ -16,6 +16,7 @@
     <a href="#supported-models--speedups"><strong>Models</strong></a> &nbsp;·&nbsp;
     <a href="#benchmarks"><strong>Benchmarks</strong></a> &nbsp;·&nbsp;
     <a href="#how-it-works"><strong>Architecture</strong></a> &nbsp;·&nbsp;
+    <a href="https://dvynsh.org/blog/metal4-rag-rerankers.html"><strong>Blog</strong></a> &nbsp;·&nbsp;
     <a href="#roadmap"><strong>Roadmap</strong></a>
   </p>
 
@@ -132,7 +133,7 @@ flowchart LR
 
 ## Benchmarks
 
-All raw JSON outputs are checked into [`results/`](results/). Expand any section below for complete tables.
+Full write-up and interactive charts: **[Metal 4 Kernels for RAG Rerankers](https://dvynsh.org/blog/metal4-rag-rerankers.html)**. All raw JSON outputs are checked into [`results/`](results/). Expand any section below for complete tables.
 
 <details open>
 <summary><strong>Scenario 1 — Single-Request Latency (B = 1) &amp; MS MARCO Ranking Parity</strong></summary>
